@@ -32,43 +32,43 @@ Click an animation to open its folder; each caption links to the MP4 version.
   <tr>
     <td align="center" width="50%">
       <a href="FDTD/1D_FDTD"><img src="FDTD/1D_FDTD/media/fdtd_1d_propagation.gif" alt="1-D FDTD" width="100%"></a><br>
-      <b>1-D FDTD</b> — plane-wave propagation<br>
+      <b>1-D FDTD:</b> Ex/Hy wave from a hard sine source, two-step ABC<br>
       <a href="FDTD/1D_FDTD/media/fdtd_1d_propagation.mp4">▶ MP4</a>
     </td>
     <td align="center" width="50%">
       <a href="FDTD/2D_FDTD_TMz_Ez"><img src="FDTD/2D_FDTD_TMz_Ez/media/fdtd_2d_propagation_3d.gif" alt="2-D FDTD TMz" width="100%"></a><br>
-      <b>2-D FDTD TMz</b> — point source with lossy rod<br>
+      <b>2-D FDTD (TMz):</b> point source scattering off a lossy rod (εr = 4, σ = 1 S/m)<br>
       <a href="FDTD/2D_FDTD_TMz_Ez/media/fdtd_2d_propagation_3d.mp4">▶ MP4</a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <a href="FDTD/2D_FDTD_line_source"><img src="FDTD/2D_FDTD_line_source/media/fdtd_2d_line_source_3d.gif" alt="2-D FDTD line source" width="100%"></a><br>
-      <b>2-D FDTD</b> — line source<br>
+      <b>2-D FDTD (TMz):</b> line-source plane waves in a parallel-plate region<br>
       <a href="FDTD/2D_FDTD_line_source/media/fdtd_2d_line_source_3d.mp4">▶ MP4</a>
     </td>
     <td align="center" width="50%">
       <a href="FDTD/2D_FDTD_PML"><img src="FDTD/2D_FDTD_PML/media/fdtd_2d_pml_3d.gif" alt="2-D FDTD with PML" width="100%"></a><br>
-      <b>2-D FDTD with PML</b><br>
+      <b>2-D FDTD (TMz):</b> short line source absorbed by a 20-cell graded PML<br>
       <a href="FDTD/2D_FDTD_PML/media/fdtd_2d_pml_3d.mp4">▶ MP4</a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <a href="FDM/Laplace_strip_line_impedance"><img src="FDM/Laplace_strip_line_impedance/media/laplace_microstrip_convergence.gif" alt="FDM Laplace strip line" width="100%"></a><br>
-      <b>FDM Laplace</b> — strip-line potential convergence<br>
+      <b>FDM Laplace:</b> Gauss–Seidel convergence of a shielded strip line (Z0 = 63.5 Ω)<br>
       <a href="FDM/Laplace_strip_line_impedance/media/laplace_microstrip_convergence.mp4">▶ MP4</a>
     </td>
     <td align="center" width="50%">
       <a href="FDM/Wave_equation_explicit"><img src="FDM/Wave_equation_explicit/media/wave_explicit.gif" alt="FDM explicit wave equation" width="100%"></a><br>
-      <b>FDM wave equation</b> — explicit scheme<br>
+      <b>FDM wave equation:</b> explicit scheme at r = 1 vs. exact sin(πx)cos(πt)<br>
       <a href="FDM/Wave_equation_explicit/media/wave_explicit.mp4">▶ MP4</a>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <a href="FEM/Laplace_triangular_elements"><img src="FEM/Laplace_triangular_elements/media/fem_laplace_triangle.png" alt="FEM Laplace triangular elements" width="100%"></a><br>
-      <b>FEM Laplace</b> — triangular elements (still image)
+      <b>FEM Laplace:</b> potential on a triangle with 16 linear elements (still image)
     </td>
     <td align="center" width="50%"></td>
   </tr>
